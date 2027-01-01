@@ -1,0 +1,17 @@
+{
+  "id": "orphan-finder",
+  "name": "Orphan Finder",
+  "version": "1.0.0",
+  "minAppVersion": "0.1.0",
+  "description": "Find orphaned files, unlinked notes, and unreferenced images across your vault with instant filtering, link insertion, markdown reports, and safe cleanup.",
+  "author": "DaVinci Notes",
+  "main": "main.js",
+  "isDesktopOnly": false,
+  "permissions": [
+    "ui:view",
+    "commands",
+    "vault:read",
+    "vault:write",
+    "editor:write"
+  ]
+}
